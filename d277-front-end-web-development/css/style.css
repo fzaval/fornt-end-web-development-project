@@ -1,0 +1,299 @@
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333333;
+    line-height: 1.6;
+}
+
+
+header {
+    background-color: #003f6b;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    position: relative;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+.header-badge {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background-color: #bf1e2e;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    z-index: 10;
+}
+
+nav {
+    background-color: #bf1e2e;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 22px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #003f6b;
+    color: #ffffff;
+}
+
+
+.page-container {
+    display: flex;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 0 20px;
+    align-items: flex-start;
+}
+
+
+aside {
+    width: 28%;
+    min-width: 220px;
+    background-color: #e4eaf0;
+    padding: 20px;
+    border-left: 5px solid #bf1e2e;
+    box-sizing: border-box;
+}
+
+aside h2,
+aside h3 {
+    color: #003f6b;
+}
+
+aside a {
+    color: #003f6b;
+    font-weight: bold;
+}
+
+
+main {
+    flex: 1;
+    background-color: white;
+    padding: 25px;
+    border-radius: 5px;
+    min-width: 0;
+}
+
+
+#main-content {
+    border-top: 4px solid #003f6b;
+}
+
+.main-image {
+    float: left;
+    width: 40%;
+    max-width: 350px;
+    height: auto;
+    margin: 0 20px 15px 0;
+    border-radius: 5px;
+}
+
+
+main section::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.feature-card {
+    background-color: #eef3f7;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    padding: 15px;
+    margin: 15px 0;
+    position: relative;
+    top: 2px;
+}
+
+.feature-card h3 {
+    color: #003f6b;
+}
+
+.feature-card a {
+    color: #bf1e2e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.feature-card a:hover {
+    text-decoration: underline;
+}
+
+
+h2 {
+    color: #003f6b;
+}
+
+footer {
+    background-color: #003f6b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .page-container {
+        flex-direction: column;
+    }
+
+    aside {
+        width: 100%;
+        min-width: 0;
+    }
+
+    main {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .main-image {
+        float: none;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 0 15px 0;
+    }
+
+    .header-badge {
+        position: static;
+        display: inline-block;
+        margin-top: 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+.interior-container {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 0 20px;
+    align-items: flex-start;
+}
+
+.interior-container main {
+    flex: 1;
+    min-width: 0;
+}
+
+.interior-container aside {
+    width: 28%;
+    min-width: 220px;
+    background-color: #e4eaf0;
+}
+
+.city-image {
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #003f6b;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #eef3f7;
+}
+
+.references {
+    background-color: #f4f4f4;
+    padding: 15px;
+    margin-top: 25px;
+}
+
+@media screen and (max-width: 768px) {
+    .interior-container {
+        flex-direction: column;
+    }
+
+    .interior-container aside {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .interior-container main {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+#contact-form button {
+    background-color: #003f6b;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#contact-form button:hover {
+    background-color: #bf1e2e;
+}

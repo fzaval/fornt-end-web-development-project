@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Texas Information</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Contact Us</h1>
+        <p>Questions or comments about Texas? Send us a message.</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="austin.html">Austin</a>
+        <a href="laredo.html">Laredo</a>
+        <a href="sanantonio.html">San Antonio</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="interior-container">
+
+        <main id="main-content">
+
+            <section>
+                <h2>Contact Us</h2>
+
+                <img src="images/texas.jpg"
+                     alt="Texas State Capitol building"
+                     class="city-image">
+
+                <h2>Contact Form</h2>
+
+                <form id="contact-form">
+
+                    <p>
+                        <label for="first-name">First Name:</label><br>
+                        <input type="text" id="first-name"
+                               name="first-name" required>
+                    </p>
+
+                    <p>
+                        <label for="last-name">Last Name:</label><br>
+                        <input type="text" id="last-name"
+                               name="last-name" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email Address:</label><br>
+                        <input type="email" id="email"
+                               name="email" required>
+                    </p>
+
+                    <p>
+                        <label for="confirm-email">Confirm Email Address:</label><br>
+                        <input type="email" id="confirm-email"
+                               name="confirm-email" required>
+                    </p>
+
+                    <p>
+                        <label for="question">Your Question:</label><br>
+                        <textarea id="question" name="question"
+                                  rows="6" required></textarea>
+                    </p>
+
+                    <button type="submit">Submit</button>
+
+                </form>
+            </section>
+
+        </main>
+
+        <aside>
+            <h2>We Welcome Your Feedback</h2>
+            <p>
+                Use this form to send questions or comments about
+                the Texas information website.
+            </p>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>2026 Texas Information Website</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
